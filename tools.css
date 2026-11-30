@@ -1,0 +1,26 @@
+/* OS Dashboard HQ tools, Wiring Diagram look (lilac #F5F5FA, plum #271B3A/#5B3A9E, amber #F2A93B). */
+.osdt{box-sizing:border-box;max-width:100%;color:#271B3A;font-family:'Bricolage Grotesque',system-ui,sans-serif}
+.osdt *{box-sizing:border-box}
+.osdt-step,.osdt-out{background:#fff;border:1.5px solid #C9C2DD;border-radius:16px;padding:1.1rem 1.2rem;margin:0 0 1rem}
+.osdt h3{font-size:1.1rem;font-weight:800;margin:0 0 .6rem}
+.osdt-hint{font-size:.9rem;color:#5D5672;margin:.2rem 0 .6rem}
+.osdt-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.osdt-chip{min-height:44px;padding:0 1rem;border-radius:99px;border:1.5px solid #C9C2DD;background:#F5F5FA;color:#271B3A;font-weight:700;cursor:pointer}
+.osdt-chip.on{background:#5B3A9E;border-color:#5B3A9E;color:#fff}
+.osdt-stages{margin:0;padding-left:1.4rem}
+.osdt-stages li{margin:.35rem 0;display:flex;gap:.4rem;align-items:center}
+.osdt-stages input{flex:1;min-width:0;min-height:40px;padding:0 .7rem;border:1.5px solid #C9C2DD;border-radius:10px;font:inherit;color:#271B3A}
+.osdt-x{min-width:40px;min-height:40px;border:1.5px solid #C9C2DD;border-radius:10px;background:#fff;color:#5B3A9E;font-size:1.2rem;cursor:pointer}
+.osdt-add{margin-top:.5rem;min-height:40px;padding:0 .9rem;border:1.5px dashed #8E7FB8;border-radius:10px;background:#fff;color:#5B3A9E;font-weight:700;cursor:pointer}
+.osdt-fields{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:.4rem .8rem}
+.osdt-fields label{display:flex;align-items:center;gap:.5rem;min-height:40px;font-weight:600}
+.osdt-fields input{width:20px;height:20px;accent-color:#5B3A9E}
+.osdt-tw{overflow-x:auto}
+.osdt table{border-collapse:collapse;width:100%;min-width:420px;font-size:.95rem}
+.osdt th,.osdt td{border-bottom:1px solid #E4DFF0;padding:.45rem .4rem;text-align:left;vertical-align:top}
+.osdt th{background:#F5F5FA}
+.osdt-dl{min-height:44px;padding:0 1.2rem;border:0;border-radius:10px;background:#5B3A9E;color:#fff;font-weight:700;cursor:pointer}
+.osdt-dl[disabled]{opacity:.5;cursor:not-allowed}
+.osdt ul,.osdt ol{font:1rem/1.55 'Source Serif 4',Georgia,serif}
+.osdt button:focus-visible,.osdt input:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
+@media(max-width:600px){.osdt-step,.osdt-out{padding:.9rem}.osdt table{min-width:0;font-size:.9rem}}
