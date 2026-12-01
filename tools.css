@@ -24,3 +24,27 @@
 .osdt ul,.osdt ol{font:1rem/1.55 'Source Serif 4',Georgia,serif}
 .osdt button:focus-visible,.osdt input:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
 @media(max-width:600px){.osdt-step,.osdt-out{padding:.9rem}.osdt table{min-width:0;font-size:.9rem}}
+/* "Which Notion OS fits you?" picker */
+.osdp{box-sizing:border-box;max-width:100%;background:#fff;border:1.5px solid #C9C2DD;border-radius:18px;padding:1.2rem 1.3rem;color:#271B3A;font-family:'Bricolage Grotesque',system-ui,sans-serif}
+.osdp *{box-sizing:border-box}
+.osdp-steps{list-style:none;display:flex;gap:.4rem;margin:0 0 .9rem;padding:0}
+.osdp-steps li{min-width:28px;height:28px;padding:0 .55rem;border-radius:99px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.8rem;background:#F5F5FA;color:#8E7FB8;border:1.5px solid #E4DFF0}
+.osdp-steps li.on{background:#5B3A9E;color:#fff;border-color:#5B3A9E}.osdp-steps li.done{background:#ECE8F6;color:#5B3A9E;border-color:#C9C2DD}
+.osdp-h{font-size:1.25rem;font-weight:800;margin:0 0 .8rem;outline:none}
+.osdp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.osdp-opt{display:flex;flex-direction:column;align-items:flex-start;gap:.2rem;min-height:56px;padding:.75rem .9rem;border:1.5px solid #C9C2DD;border-radius:12px;background:#F5F5FA;color:#271B3A;text-align:left;font:inherit;cursor:pointer}
+.osdp-opt b{font-weight:800;font-size:1rem}.osdp-opt span{font-size:.88rem;color:#5D5672}
+.osdp-opt:hover{border-color:#5B3A9E;background:#fff}
+.osdp-nav{margin:.8rem 0 0}
+.osdp-back{min-height:40px;padding:0 .9rem;border:1.5px solid #C9C2DD;border-radius:10px;background:#fff;color:#5B3A9E;font:700 .9rem 'Bricolage Grotesque',system-ui,sans-serif;cursor:pointer}
+.osdp-res{outline:none}
+.osdp-k{margin:0 0 .4rem;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#5B3A9E}
+.osdp-card{display:flex;gap:1rem;align-items:center;padding:.8rem;border:1.5px solid #C9C2DD;border-radius:14px;background:#fff;text-decoration:none!important;color:#271B3A!important}
+.osdp-card:hover{border-color:#5B3A9E}
+.osdp-card img{width:150px;height:96px;object-fit:cover;border-radius:10px;border:1.5px solid #E4DFF0;flex:none;background:#F5F5FA}
+.osdp-cb{display:flex;flex-direction:column;gap:.25rem;min-width:0}
+.osdp-t{font-weight:800;font-size:1.15rem}.osdp-pr{font-weight:700;color:#5B3A9E}.osdp-pr em{font-style:normal;font-weight:500;color:#8E7FB8;font-size:.8rem}
+.osdp-why{font:1rem/1.5 'Source Serif 4',Georgia,serif;color:#3D3452}.osdp-go{font-weight:700;color:#5B3A9E;text-decoration:underline}
+.osdp-alt{margin:.7rem 0 0;font:1rem/1.5 'Source Serif 4',Georgia,serif}.osdp-alt a{color:#5B3A9E;font-weight:700}
+.osdp button:focus-visible,.osdp a:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
+@media(max-width:600px){.osdp{padding:1rem}.osdp-grid{grid-template-columns:1fr}.osdp-card{flex-direction:column;align-items:flex-start}.osdp-card img{width:100%;height:auto;aspect-ratio:16/10}}
