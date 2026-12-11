@@ -48,3 +48,28 @@
 .osdp-alt{margin:.7rem 0 0;font:1rem/1.5 'Source Serif 4',Georgia,serif}.osdp-alt a{color:#5B3A9E;font-weight:700}
 .osdp button:focus-visible,.osdp a:focus-visible{outline:3px solid #F2A93B;outline-offset:2px}
 @media(max-width:600px){.osdp{padding:1rem}.osdp-grid{grid-template-columns:1fr}.osdp-card{flex-direction:column;align-items:flex-start}.osdp-card img{width:100%;height:auto;aspect-ratio:16/10}}
+/* "Template or custom build?" checker (reuses the picker's .osdp look) */
+.osdc{max-width:880px;margin-left:auto;margin-right:auto}
+.osdc-v{font-size:1.45rem;font-weight:800;margin:0 0 .4rem;color:#5B3A9E}
+.osdc-p{margin:0 0 .7rem;font:1.05rem/1.55 'Source Serif 4',Georgia,serif;color:#3D3452}
+.osdc-why,.osdc-g{margin:0 0 1rem;padding-left:1.3rem;font:1rem/1.55 'Source Serif 4',Georgia,serif;color:#3D3452}
+.osdc-why li,.osdc-g li{margin:.25rem 0}
+.osdc-g a{color:#5B3A9E;font-weight:700}
+.osdc .osdp-opt{min-height:56px}
+.osdc .osdp-back{min-height:44px}
+/* Notion habit tracker builder (reuses .osdt) */
+.osdh{max-width:880px;margin-left:auto;margin-right:auto}
+.osdh .osdt-chip,.osdh .osdt-add,.osdh .osdt-x{min-height:44px}
+.osdh .osdt-x{min-width:44px}
+.osdh .osdt-chip[disabled]{opacity:.45;cursor:not-allowed}
+.osdh-l{display:block;font-weight:700;margin:.9rem 0 .35rem}
+.osdh-row{display:flex;gap:.5rem}
+.osdh-row input{flex:1;min-width:0;min-height:44px;padding:0 .8rem;border:1.5px solid #C9C2DD;border-radius:10px;font:inherit;color:#271B3A}
+.osdh-row .osdt-add{margin-top:0}
+.osdh-own{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+.osdh-own li{display:flex;align-items:center;gap:.4rem;padding-left:.9rem;border:1.5px solid #5B3A9E;border-radius:99px;font-weight:700}
+.osdh-own .osdt-x{border:0;border-radius:99px}
+.osdh-fl{margin:.8rem 0 .3rem;font-weight:700}
+.osdh-code{margin:0 0 .4rem;padding:.7rem .8rem;background:#F5F5FA;border:1.5px solid #E4DFF0;border-radius:10px;font:.88rem/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.osdh-ready a{color:#5B3A9E;font-weight:700}
+.osdh .osdt-out a{color:#5B3A9E}
