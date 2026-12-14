@@ -73,3 +73,19 @@
 .osdh-code{margin:0 0 .4rem;padding:.7rem .8rem;background:#F5F5FA;border:1.5px solid #E4DFF0;border-radius:10px;font:.88rem/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
 .osdh-ready a{color:#5B3A9E;font-weight:700}
 .osdh .osdt-out a{color:#5B3A9E}
+/* Notion Semester Planner Builder (tool 5): 44px targets, labeled fields, the grid scrolls in its own box */
+.osds-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end}
+.osds-f{display:flex;flex-direction:column;gap:.2rem;min-width:0}
+.osds-f label{font-weight:700;font-size:.9rem}
+.osds-grow{flex:1 1 200px}
+.osds-w input{width:7rem}
+.osds input,.osds select{min-height:44px;padding:0 .7rem;border:1.5px solid #C9C2DD;border-radius:10px;font:inherit;color:#271B3A;background:#fff;max-width:100%}
+.osds .osdt-add,.osds .osdt-x{min-height:44px;min-width:44px;margin-top:0}
+.osds-list{list-style:none;margin:0 0 .6rem;padding:0}
+.osds-list li{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:.25rem 0;border-bottom:1px solid #E4DFF0;font-family:'Bricolage Grotesque',system-ui,sans-serif}
+.osds-grid{max-height:28rem;overflow:auto;border:1px solid #E4DFF0;border-radius:10px}
+.osds-grid table{min-width:520px}
+.osds-grid th[scope=row]{white-space:nowrap}
+.osds-grid td div{margin:0 0 .3rem}
+.osds-code{white-space:pre-wrap;word-break:break-word;background:#F5F5FA;border:1px solid #E4DFF0;border-radius:10px;padding:.7rem;font-size:.85rem}
+.osds-ready a,.osds .osdt-hint a{display:inline-flex;align-items:center;min-height:44px}
